@@ -4,7 +4,7 @@ from urllib.parse import urlsplit, unquote
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = "https://8kgchymjf6-lgtm.github.io/coreguard-website/"
+BASE = "https://mlundev.github.io/coreguard-website/"
 
 PAGES = (
     "index.html",

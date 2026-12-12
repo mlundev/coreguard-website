@@ -4,7 +4,7 @@ about: Report a reproducible issue with the CoreGuard website
 title: ""
 ---
 
-This issue will be public. Read the [CoreGuard Privacy Policy](https://8kgchymjf6-lgtm.github.io/coreguard-website/privacy.html) before sharing diagnostics or other information.
+This issue will be public. Read the [CoreGuard Privacy Policy](https://mlundev.github.io/coreguard-website/privacy.html) before sharing diagnostics or other information.
 
 ## Description
 
@@ -22,4 +22,4 @@ This issue will be public. Read the [CoreGuard Privacy Policy](https://8kgchymjf
 - Device or screen size:
 
 Review screenshots and logs for credentials and personal information before posting.
-Report vulnerabilities through [private security reporting](https://github.com/8kgchymjf6-lgtm/coreguard-website/security/advisories/new).
+Report vulnerabilities through [private security reporting](https://github.com/mlundev/coreguard-website/security/advisories/new).

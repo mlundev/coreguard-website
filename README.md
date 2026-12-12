@@ -66,7 +66,7 @@ The CoreGuard application source code is maintained separately.
 ## Release baseline
 
 CoreGuard 1.0.1, build 17.
-Official release: https://github.com/8kgchymjf6-lgtm/coreguard/releases/tag/v1.0.1
+Official release: https://github.com/mlundev/coreguard/releases/tag/v1.0.1
 The downloadable app is ad hoc signed and not Apple-notarized.
 Apple Silicon, macOS 14 or later.
 
@@ -87,4 +87,4 @@ MIT License. See [LICENSE](LICENSE).
 Existing third-party rights and notices remain applicable.
 
 Project repository:
-https://github.com/8kgchymjf6-lgtm/coreguard
+https://github.com/mlundev/coreguard
