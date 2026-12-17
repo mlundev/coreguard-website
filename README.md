@@ -55,7 +55,7 @@ using the app, start with the [support page](support.html).
 
 ## Publication
 
-The website is published through GitHub Pages, and CoreGuard 1.0.1 is available as a free, stable GitHub release.
+The website is published through GitHub Pages, and CoreGuard 1.0.2 is available as a free, stable GitHub release.
 The final privacy review is pending.
 GitHub Issues are intended for non-sensitive community support. They are public;
 do not submit personal data or security vulnerabilities there.
@@ -65,8 +65,8 @@ The CoreGuard application source code is maintained separately.
 
 ## Release baseline
 
-CoreGuard 1.0.1, build 17.
-Official release: https://github.com/mlundev/coreguard/releases/tag/v1.0.1
+CoreGuard 1.0.2, build 18.
+Official release: https://github.com/mlundev/coreguard/releases/tag/v1.0.2
 The downloadable app is ad hoc signed and not Apple-notarized.
 Apple Silicon, macOS 14 or later.
 
