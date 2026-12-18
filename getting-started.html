@@ -72,8 +72,20 @@
 
             <p>
                 <a href="https://github.com/mlundev/coreguard/releases/tag/v1.0.2">Download the official CoreGuard 1.0.2 release from GitHub</a>.
-                Select <code>CoreGuard-v1.0.2-arm64.zip</code>, extract it and move
-                <code>CoreGuard.app</code> to Applications.
+                Save <code>CoreGuard-v1.0.2-arm64.zip</code> and <code>SHA256SUMS.txt</code>
+                in the same folder. Keep the ZIP file intact until you verify it.
+            </p>
+
+            <p>
+                To check the SHA-256 checksum, open Terminal in that folder and run
+                <code>shasum -a 256 -c SHA256SUMS.txt</code>.
+            </p>
+
+            <p>
+                If Terminal shows <code>CoreGuard-v1.0.2-arm64.zip: OK</code>, unzip the file
+                and move <code>CoreGuard.app</code> to Applications.
+                If the check fails, delete both files and download them again from the official release.
+                Do not open the app until the check passes.
             </p>
 
             <div class="notice">
